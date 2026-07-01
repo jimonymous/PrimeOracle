@@ -1,10 +1,7 @@
 # PrimeOracle
-Generates a prime/composite field over a finite interval, not as a list of primes, but as a binary mask. The mask itself becomes a direct-addressable primality database.
 
 To run use 
     python primeOracle.py 1 1000000000
-
-# PrimeOracle
 
 PrimeOracle generates a finite prime/composite field over an integer interval.
 
